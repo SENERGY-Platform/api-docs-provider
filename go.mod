@@ -9,8 +9,8 @@ require (
 	github.com/SENERGY-Platform/go-service-base/config-hdl v1.2.0
 	github.com/SENERGY-Platform/go-service-base/srv-info-hdl v0.2.0
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
-	github.com/gin-contrib/cors v1.7.11
-	github.com/gin-contrib/requestid v1.0.10
+	github.com/gin-contrib/cors v1.7.12
+	github.com/gin-contrib/requestid v1.0.11
 	github.com/gin-gonic/gin v1.12.0
 	github.com/google/uuid v1.6.0
 )
@@ -46,8 +46,8 @@ require (
 	go.opentelemetry.io/otel v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	golang.org/x/arch v0.33.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
